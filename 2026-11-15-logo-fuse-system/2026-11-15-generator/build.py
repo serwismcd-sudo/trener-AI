@@ -57,11 +57,15 @@ def F(fam,wt):
     return FONTS[(fam,wt)]
 
 GOLD=[(0,"#8A6A1F"),(.22,"#D4AF37"),(.45,"#F6E27A"),(.55,"#FBF0A8"),(.72,"#D4AF37"),(1,"#B8860B")]
+BLUV=[(0,"#7FE3FF"),(.16,"#38BDF8"),(.42,"#2F7BF2"),(.5,"#5AA2FF"),(.62,"#4B5FEA"),(.82,"#7C4DF0"),(1,"#B26BFF")]
+PAL=os.environ.get("PAL","gold"); SUF="" if PAL=="gold" else "-blekit-fiolet"
+ACC,ACC2,PXC=("#D4AF37","#F1E3A6","#E3C25A") if PAL=="gold" else ("#5AA2FF","#CFE0FF","#5B8CF5")
 SILV=[(0,"#6E7378"),(.22,"#B9BEC4"),(.45,"#F2F4F6"),(.55,"#FFFFFF"),(.72,"#B4B9BF"),(1,"#7C8187")]
-def grads(uid,stops=GOLD):
+def grads(uid,stops=None):
+    stops=stops or (GOLD if PAL=="gold" else BLUV)
     st="".join(f'<stop offset="{o}" stop-color="{c}"/>' for o,c in stops)
     return (f'<linearGradient id="gm{uid}" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="100" y2="100">{st}</linearGradient>'
-            f'<linearGradient id="gt{uid}" x1="0" y1="0" x2="1" y2="1">{st}</linearGradient>')
+            f'<linearGradient id="gt{uid}" x1="0" y1="0" x2="1" y2="{1 if PAL=="gold" else .25}">{st}</linearGradient>')
 
 def lockup(c,layout,pm,pt,uid=""):
     """zwraca (svg, w, h). pm = paint sygnetu, pt = paint tekstu"""
@@ -93,6 +97,11 @@ def place(s,w,h,bx,by,bw,bh):
 
 # ---------- TLA PREMIUM ----------
 def bg(kind,uid,w,h,seed=3):
+    o=_bg(kind,uid,w,h,seed)
+    if PAL!="gold":
+        for a,b in (("#1b1b1e","#141a2c"),("#060607","#04050b"),("#17191c","#111522"),("#2b2e33","#232a42"),("#1c1e21","#151a2a"),("#0c0d0f","#070912"),("#0b0b0d","#080a14"),("#1d1c1f","#1a1d36"),("#070708","#05060d"),("0 0 0 0 .92  0 0 0 0 .88  0 0 0 0 .78","0 0 0 0 .7  0 0 0 0 .8  0 0 0 0 1")): o=o.replace(a,b)
+    return o
+def _bg(kind,uid,w,h,seed=3):
     r=f'x="0" y="0" width="{w}" height="{h}"'
     fr=f'filterUnits="userSpaceOnUse" {r} color-interpolation-filters="sRGB"'
     vig=(f'<radialGradient id="v{uid}" cx=".5" cy=".42" r=".8"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".78"/></radialGradient>')
@@ -128,13 +137,13 @@ def tile(i,c):
     uid=f"t{i}"
     # sygnet do 32/16
     for px in (32,16):
-        open(f"{TMP}/s{i}.svg","w").write(SVGH(100,100,f'<rect width="100" height="100" fill="#0d0d0e"/><g transform="translate(6,6) scale(.88)">{c["m"]("#E3C25A","px")}</g>'))
+        open(f"{TMP}/s{i}.svg","w").write(SVGH(100,100,f'<rect width="100" height="100" fill="#0d0d0e"/><g transform="translate(6,6) scale(.88)">{c["m"](PXC,"px")}</g>'))
         render(f"{TMP}/s{i}.svg",f"{TMP}/s{i}-{px}.png",px)
     body=f'<defs>{grads(uid)}<filter id="sh{uid}" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#000" flood-opacity=".7"/></filter></defs>'
     body+=bg(BG[i],uid,TW,800,seed=3+i*4)
     s,w,h=lockup(c,"v",f"url(#gm{uid})",f"url(#gt{uid})",uid)
     body+=f'<g filter="url(#sh{uid})">'+place(s,w,h,250,95,800,610)+'</g>'
-    body+=f'<text x="44" y="70" font-family="Inter" font-weight="600" font-size="30" fill="#D4AF37" letter-spacing="4">0{i+1}</text>'
+    body+=f'<text x="44" y="70" font-family="Inter" font-weight="600" font-size="30" fill="{ACC}" letter-spacing="4">0{i+1}</text>'
     # pasek mono
     body+=f'<rect x="0" y="800" width="520" height="230" fill="#000"/><rect x="520" y="800" width="520" height="230" fill="#fff"/><rect x="1040" y="800" width="260" height="230" fill="#0d0d0e"/>'
     s,w,h=lockup(c,"h","#fff","#fff",uid+"w"); body+=place(s,w,h,50,845,420,140)
@@ -143,7 +152,7 @@ def tile(i,c):
            f'<image x="1212" y="916" width="64" height="64" style="image-rendering:pixelated" image-rendering="optimizeSpeed" href="data:image/png;base64,{b64(f"{TMP}/s{i}-16.png")}"/>'
            f'<g font-family="Inter" font-size="17" fill="#8d8d92"><text x="1068" y="1008">32 px ×4</text><text x="1212" y="1008">16 px ×4</text></g>')
     body+=f'<rect x="0" y="1030" width="{TW}" height="180" fill="#121214"/>'
-    body+=f'<text x="44" y="1090" font-family="Inter" font-weight="700" font-size="34" fill="#F1E3A6">{i+1}. {c["n"]}</text>'
+    body+=f'<text x="44" y="1090" font-family="Inter" font-weight="700" font-size="34" fill="{ACC2}">{i+1}. {c["n"]}</text>'
     for j,l in enumerate(wrap(c["d"],78)):
         body+=f'<text x="44" y="{1134+j*34}" font-family="Inter" font-size="25" fill="#c9c9ce">{l}</text>'
     return body
@@ -152,16 +161,16 @@ tiles={}
 for i,c in enumerate(C):
     t=tile(i,c); tiles[i]=t
     if i in only:
-        p=f"{OUT}/{D}-koncepcja-{i+1}"
+        p=f"{OUT}/{D}-koncepcja-{i+1}{SUF}"
         open(p+".svg","w").write(SVGH(TW,TH,t)); render(p+".svg",p+".png",1300)
 # plansza
 PW,PH=3*TW+4*40, 2*TH+3*40+170
-b=f'<rect width="{PW}" height="{PH}" fill="#08080a"/><text x="40" y="92" font-family="Inter" font-weight="700" font-size="56" fill="#F1E3A6" letter-spacing="2">FUSE SYSTEM INSTALLATION — etap 1: sześć koncepcji znaku</text><text x="40" y="142" font-family="Inter" font-size="28" fill="#9a9aa0">u góry: złoto na tle premium (układ pionowy) · pasek: mono biały / mono czarny (układ poziomy) · sygnet 32 px i 16 px w powiększeniu</text>'
+b=f'<rect width="{PW}" height="{PH}" fill="#08080a"/><text x="40" y="92" font-family="Inter" font-weight="700" font-size="56" fill="{ACC2}" letter-spacing="2">FUSE SYSTEM INSTALLATION — etap 1: sześć koncepcji znaku{" · błękit → niebieski → fiolet" if SUF else ""}</text><text x="40" y="142" font-family="Inter" font-size="28" fill="#9a9aa0">u góry: {"złoto" if not SUF else "gradient"} na tle premium (układ pionowy) · pasek: mono biały / mono czarny (układ poziomy) · sygnet 32 px i 16 px w powiększeniu</text>'
 for i in range(6):
     x=40+(i%3)*(TW+40); y=170+(i//3)*(TH+40)
     b+=f'<svg x="{x}" y="{y}" width="{TW}" height="{TH}" viewBox="0 0 {TW} {TH}">{tiles[i]}</svg>'
 if not sys.argv[1:] or "board" in os.environ.get("B",""):
-    open(f"{OUT}/{D}-plansza-zbiorcza.svg","w").write(SVGH(PW,PH,b)); render(f"{OUT}/{D}-plansza-zbiorcza.svg",f"{OUT}/{D}-plansza-zbiorcza.png",PW)
+    open(f"{OUT}/{D}-plansza-zbiorcza{SUF}.svg","w").write(SVGH(PW,PH,b)); render(f"{OUT}/{D}-plansza-zbiorcza{SUF}.svg",f"{OUT}/{D}-plansza-zbiorcza{SUF}.png",PW)
 
 # arkusz kerningu
 b='<rect width="1600" height="1500" fill="#000"/>'
@@ -169,15 +178,15 @@ for i,c in enumerate(C):
     t,w,h=lockup(c,"h","#fff","#fff",f"q{i}"); b+=place(t,w,h,40,20+i*245,1520,215)
 open(f"{TMP}/kern.svg","w").write(SVGH(1600,1500,b)); render(f"{TMP}/kern.svg",f"{TMP}/kern.png",1600)
 # HTML
-cards="".join(f'''<figure><a href="{D}-koncepcja-{i+1}.svg"><img src="{D}-koncepcja-{i+1}.png" alt="Koncepcja {i+1}: {c["n"]}"></a>
+cards="".join(f'''<figure><a href="{D}-koncepcja-{i+1}{SUF}.svg"><img src="{D}-koncepcja-{i+1}{SUF}.png" alt="Koncepcja {i+1}: {c["n"]}"></a>
 <figcaption><b>{i+1}. {c["n"]}</b> {c["d"]} <span>Font: {c["f"][0].replace("-"," ").title()} (SIL OFL), tekst zamieniony na krzywe.</span></figcaption></figure>''' for i,c in enumerate(C))
-open(f"{OUT}/{D}-plansza-zbiorcza.html","w").write(f'''<!doctype html><html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+open(f"{OUT}/{D}-plansza-zbiorcza{SUF}.html","w").write(f'''<!doctype html><html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FUSE SYSTEM INSTALLATION – etap 1: koncepcje znaku</title>
 <style>body{{margin:0;background:#08080a;color:#c9c9ce;font:16px/1.5 Inter,system-ui,sans-serif;padding:32px 20px}}
-h1{{color:#F1E3A6;font-size:26px;letter-spacing:.04em;margin:0 0 6px}}p{{margin:0 0 28px;color:#9a9aa0;max-width:900px}}
+h1{{color:{ACC2};font-size:26px;letter-spacing:.04em;margin:0 0 6px}}p{{margin:0 0 28px;color:#9a9aa0;max-width:900px}}
 main{{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:24px;max-width:1800px;margin:auto}}header{{max-width:1800px;margin:auto}}
 figure{{margin:0;background:#121214;border:1px solid #232326}}img{{display:block;width:100%;height:auto}}
-figcaption{{padding:14px 18px 18px}}figcaption b{{display:block;color:#F1E3A6;font-size:18px}}figcaption span{{display:block;color:#77777d;font-size:13px;margin-top:6px}}</style>
+figcaption{{padding:14px 18px 18px}}figcaption b{{display:block;color:{ACC2};font-size:18px}}figcaption span{{display:block;color:#77777d;font-size:13px;margin-top:6px}}</style>
 <header><h1>FUSE SYSTEM INSTALLATION — etap 1: sześć koncepcji znaku</h1>
-<p>Każda karta: złoto na tle premium (układ pionowy), pasek mono biały / mono czarny (układ poziomy) oraz sygnet w 32 px i 16 px w powiększeniu ×4. Kliknięcie otwiera wersję wektorową SVG.</p></header>
+<p>Każda karta: {"złoto" if not SUF else "gradient błękit–niebieski–fiolet"} na tle premium (układ pionowy), pasek mono biały / mono czarny (układ poziomy) oraz sygnet w 32 px i 16 px w powiększeniu ×4. Kliknięcie otwiera wersję wektorową SVG.</p></header>
 <main>{cards}</main></html>''')
