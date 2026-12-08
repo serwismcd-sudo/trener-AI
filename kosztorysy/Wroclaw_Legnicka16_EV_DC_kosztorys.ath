@@ -1,0 +1,3091 @@
+[KOSZTORYS ATHENASOFT]
+co=Copyright Athenasoft Sp. z o.o.
+wf=5
+pr=NORMA	5.17.300.14
+op=1
+opn=2	1	2	1	1	0	19	8	0	7	0	0	0	0	1.	1	1	0	0	3	1	2	0	0	1
+prn=2	2	3	2	4	1	6	0	1	0
+own=4	0	1	0	1	0	0	1	0	0	0	0	1	1	1	0	poz.	{	}	1	0	0	0	0	0	0	1	0	2	0	0	1	1	0	0	0	0	0	0	0
+pm=dzia³	dzia³
+pd=dzia³u	dzia³u
+mm=dzia³y	dzia³y
+md=dzia³ów	dzia³ów
+wan=PLN
+wbn=PLN	z³
+wk=57021,06
+na=Koszty poœrednie	Zysk
+wn=0	0
+ir=1
+
+[PODSUMOWANIE]
+wa=
+kb=45911,28	7986,84	33309,44	4615	0	0	0	
+na=8569,25	5431,05	0	3138,2	0	0	0	12601,84	Kp	Koszty poœrednie	68% (R+S)
+na=2540,53	1610,15	0	930,38	0	0	0	21171,09	Z	Zysk	12% (R+S+Kp(R+S))
+wc=57021,06	15028,04	33309,44	8683,58	0	0	0	
+
+[STRONA TYT]
+na=KOSZTORYS OFERTOWY	PRZEDMIAR
+nfn=
+afn=
+nb=Budowa stacji ³adowania pojazdów elektrycznych DC (Delta UFC200) - proj. P_001864 rew. 01
+ab=ul. Legnicka 16, 53-671 Wroc³aw, dz. 10/22, 10/8 AR_7 obr. Stare Miasto
+ni=GreenWay Polska Sp. z o.o.
+ai=ul. £u¿ycka 3c, 81-537 Gdynia
+br=ELEKTRYCZNA
+nk=	
+cpv=45311200-2	Roboty w zakresie instalacji elektrycznych
+
+[CHARAKTERYSTYKA OBIEKTU]
+sz=	0
+lp=1	2
+pa=0	1	1	
+pa=0	1	0	
+rtf={\rtf1\ansi\ansicpg1250 }
+
+[NARZUTY NORMA 2]
+na=Koszty poœrednie	Kp
+wa=68	1	0	
+op=1	0
+nr=1
+ns=1
+
+[NARZUTY NORMA 2]
+na=Zysk	Z
+wa=12	1	0	
+op=1	0
+nr=1
+ns=1
+
+[NARZUTY NEX 1]
+na=Koszt zakupu	Kz
+kz=6		1
+
+[NARZUTY NEX 2]
+na=Koszty poœrednie	Kp
+wa=68	1	1	0
+nr=1	R	1	68	0
+ns=1	S	1	68	0
+
+[NARZUTY NEX 2]
+na=Zysk	Z
+wa=12	1	1	0
+nr=1	R+Kp	1	12	0
+ns=1	S+Kp	1	12	0
+
+[RMS ZEST 1]
+ty=R	0
+na=robocizna	0	
+id=999	1	
+jm=r-g	149
+ce=62					0		
+cw=62	PLN	62
+wa=7986,84
+il=128,82
+
+[RMS ZEST 2]
+ty=S	0
+na=us³uga geodezyjna - wytyczenie i inwentaryzacja	0	
+id=	1	
+jm=kpl.	000
+ce=2200					0		
+cw=2200	PLN	2200
+wa=2200
+il=1
+
+[RMS ZEST 3]
+ty=M	0
+na=piasek do zasypki kabli	0	
+id=	1	
+jm=m	040
+ce=8,48					0		
+cw=8	PLN	8
+wa=50,88
+kz=4	-1		1	6
+il=6
+
+[RMS ZEST 4]
+ty=M	0
+na=folia kalandrowana niebieska 20 cm	0	
+id=	2	
+jm=m	040
+ce=1,59					0		
+cw=1,5	PLN	1,5
+wa=9,54
+kz=4	-1		1	6
+il=6
+
+[RMS ZEST 5]
+ty=S	0
+na=zagêszczarka spalinowa	0	
+id=	2	
+jm=m3	060
+ce=8					0		
+cw=8	PLN	8
+wa=20
+il=2,5
+
+[RMS ZEST 6]
+ty=M	0
+na=op³ata za sk³adowanie gruntu	0	
+id=	3	
+jm=m3	060
+ce=42,4					0		
+cw=40	PLN	40
+wa=84,8
+kz=4	-1		1	2
+il=2
+
+[RMS ZEST 7]
+ty=S	0
+na=samochód samowy³adowczy z za³adunkiem	0	
+id=	3	
+jm=m3	060
+ce=90					0		
+cw=90	PLN	90
+wa=180
+il=2
+
+[RMS ZEST 8]
+ty=M	0
+na=podsypka cem.-piask. + kostka brukowa uzupe³nienie	0	
+id=	4	
+jm=m2	050
+ce=33,92					0		
+cw=32	PLN	32
+wa=237,44
+kz=4	-1		1	7
+il=7
+
+[RMS ZEST 9]
+ty=S	0
+na=zagêszczarka wibracyjna	0	
+id=	4	
+jm=m2	050
+ce=2					0		
+cw=2	PLN	2
+wa=14
+il=7
+
+[RMS ZEST 10]
+ty=S	0
+na=us³uga - wiercenie wiertnic¹ diamentow¹ fi 180 mm	0	
+id=	5	
+jm=szt.	020
+ce=950					0		
+cw=950	PLN	950
+wa=950
+il=1
+
+[RMS ZEST 11]
+ty=M	0
+na=przepust Hauff HRD150 SG 9x6-25 b40 A2/EPDM55	0	
+id=	5	
+jm=kpl.	000
+ce=2067					0		
+cw=1950	PLN	1950
+wa=2067
+kz=4	-1		1	1
+il=1
+
+[RMS ZEST 12]
+ty=M	0
+na=masa ognioochronna REI 120 - zestaw	0	
+id=	6	
+jm=kpl.	000
+ce=402,8					0		
+cw=380	PLN	380
+wa=805,6
+kz=4	-1		1	2
+il=2
+
+[RMS ZEST 13]
+ty=M	0
+na=profil ochronny krawêdzi / rura dzielona	0	
+id=	7	
+jm=kpl.	000
+ce=159					0		
+cw=150	PLN	150
+wa=159
+kz=4	-1		1	1
+il=1
+
+[RMS ZEST 14]
+ty=M	0
+na=kabel NA2XH-J 1x120 mm2 0,6/1 kV + uchwyty	0	
+id=	8	
+jm=m	040
+ce=27,56					0		
+cw=26	PLN	26
+wa=6201
+kz=4	-1		1	225
+il=225
+
+[RMS ZEST 15]
+ty=M	0
+na=kabel NA2XH-J 1x120 mm2 0,6/1 kV	0	
+id=	9	
+jm=m	040
+ce=25,44					0		
+cw=24	PLN	24
+wa=2060,64
+kz=4	-1		1	81
+il=81
+
+[RMS ZEST 16]
+ty=M	0
+na=rura os³onowa DVR fi 160 niebieska	0	
+id=	10	
+jm=m	040
+ce=25,44					0		
+cw=24	PLN	24
+wa=228,96
+kz=4	-1		1	9
+il=9
+
+[RMS ZEST 17]
+ty=M	0
+na=kabel YKXS 1x185 mm2 0,6/1 kV	0	
+id=	11	
+jm=m	040
+ce=103,88					0		
+cw=98	PLN	98
+wa=3635,8
+kz=4	-1		1	35
+il=35
+
+[RMS ZEST 18]
+ty=M	0
+na=kabel FTPw kat. 5e F/UTP 4x2x0,5 zewn. ¿elowany	0	
+id=	12	
+jm=m	040
+ce=5,3					0		
+cw=5	PLN	5
+wa=79,5
+kz=4	-1		1	15
+il=15
+
+[RMS ZEST 19]
+ty=M	0
+na=koñcówka bimetaliczna Al/Cu 120 mm2 + koszulka termokurczliwa	0	
+id=	13	
+jm=szt.	020
+ce=23,32					0		
+cw=22	PLN	22
+wa=209,88
+kz=4	-1		1	9
+il=9
+
+[RMS ZEST 20]
+ty=S	0
+na=praska hydrauliczna	0	
+id=	6	
+jm=szt.	020
+ce=1					0		
+cw=1	PLN	1
+wa=9
+il=9
+
+[RMS ZEST 21]
+ty=M	0
+na=koñcówka Cu 185 mm2 rurowa	0	
+id=	14	
+jm=szt.	020
+ce=19,08					0		
+cw=18	PLN	18
+wa=95,4
+kz=4	-1		1	5
+il=5
+
+[RMS ZEST 22]
+ty=S	0
+na=praska hydrauliczna	0	
+id=	7	
+jm=szt.	020
+ce=1					0		
+cw=1	PLN	1
+wa=5
+il=5
+
+[RMS ZEST 23]
+ty=M	0
+na=oznacznik kablowy trwa³y	0	
+id=	15	
+jm=kpl.	000
+ce=84,8					0		
+cw=80	PLN	80
+wa=84,8
+kz=4	-1		1	1
+il=1
+
+[RMS ZEST 24]
+ty=M	0
+na=materia³y wg opisu pozycji	0	
+id=	16	
+jm=szt.	020
+ce=3,18					0		
+cw=3	PLN	3
+wa=95,4
+kz=4	-1		1	30
+il=30
+
+[RMS ZEST 25]
+ty=S	0
+na=miernik izolacji	0	
+id=	8	
+jm=szt.	020
+ce=3					0		
+cw=3	PLN	3
+wa=42
+il=14
+
+[RMS ZEST 26]
+ty=S	0
+na=tester okablowania strukturalnego	0	
+id=	9	
+jm=szt.	020
+ce=10					0		
+cw=10	PLN	10
+wa=10
+il=1
+
+[RMS ZEST 27]
+ty=M	0
+na=z³¹cze kablowe ZCh kompletne wg rys. E3 z fundamentem	0	
+id=	17	
+jm=kpl.	000
+ce=13250					0		
+cw=12500	PLN	12500
+wa=13250
+kz=4	-1		1	1
+il=1
+
+[RMS ZEST 28]
+ty=S	0
+na=samochód dostawczy z HDS	0	
+id=	10	
+jm=kpl.	000
+ce=150					0		
+cw=150	PLN	150
+wa=150
+il=1
+
+[RMS ZEST 29]
+ty=M	0
+na=wk³adka bezpiecznikowa NH3 315 A	0	
+id=	18	
+jm=szt.	020
+ce=169,6					0		
+cw=160	PLN	160
+wa=508,8
+kz=4	-1		1	3
+il=3
+
+[RMS ZEST 30]
+ty=M	0
+na=uziom pionowy St/Cu 5/8" 6 m - komplet	0	
+id=	19	
+jm=kpl.	000
+ce=551,2					0		
+cw=520	PLN	520
+wa=551,2
+kz=4	-1		1	1
+il=1
+
+[RMS ZEST 31]
+ty=S	0
+na=m³ot elektryczny	0	
+id=	11	
+jm=kpl.	000
+ce=40					0		
+cw=40	PLN	40
+wa=40
+il=1
+
+[RMS ZEST 32]
+ty=M	0
+na=bednarka FeZn 40x5 mm	0	
+id=	20	
+jm=m	040
+ce=14,84					0		
+cw=14	PLN	14
+wa=74,2
+kz=4	-1		1	5
+il=5
+
+[RMS ZEST 33]
+ty=M	0
+na=z³¹cze krzy¿owe / materia³y antykorozyjne	0	
+id=	21	
+jm=szt.	020
+ce=15,9					0		
+cw=15	PLN	15
+wa=31,8
+kz=4	-1		1	2
+il=2
+
+[RMS ZEST 34]
+ty=S	0
+na=miernik rezystancji uziemieñ	0	
+id=	12	
+jm=pomiar	108
+ce=5					0		
+cw=5	PLN	5
+wa=5
+il=1
+
+[RMS ZEST 35]
+ty=M	0
+na=podsypka i materia³y do poziomowania	0	
+id=	22	
+jm=kpl.	000
+ce=190,8					0		
+cw=180	PLN	180
+wa=190,8
+kz=4	-1		1	1
+il=1
+
+[RMS ZEST 36]
+ty=S	0
+na=minikoparka / zagêszczarka	0	
+id=	13	
+jm=kpl.	000
+ce=120					0		
+cw=120	PLN	120
+wa=120
+il=1
+
+[RMS ZEST 37]
+ty=M	0
+na=materia³y monta¿owe	0	
+id=	23	
+jm=kpl.	000
+ce=53					0		
+cw=50	PLN	50
+wa=53
+kz=4	-1		1	1
+il=1
+
+[RMS ZEST 38]
+ty=S	0
+na=sprzêt / us³uga	0	
+id=	14	
+jm=kpl.	000
+ce=850					0		
+cw=850	PLN	850
+wa=850
+il=1
+
+[RMS ZEST 39]
+ty=M	0
+na=materia³y monta¿owe	0	
+id=	24	
+jm=kpl.	000
+ce=31,8					0		
+cw=30	PLN	30
+wa=31,8
+kz=4	-1		1	1
+il=1
+
+[RMS ZEST 40]
+ty=M	0
+na=s³upek ochronny bia³o-czarny fi 120 h=1200 kotwiony	0	
+id=	25	
+jm=szt.	020
+ce=339,2					0		
+cw=320	PLN	320
+wa=678,4
+kz=4	-1		1	2
+il=2
+
+[RMS ZEST 41]
+ty=M	0
+na=znak D-18a + tabliczka EV + s³upek fi 60 4,2 m + fundament	0	
+id=	26	
+jm=kpl.	000
+ce=826,8					0		
+cw=780	PLN	780
+wa=826,8
+kz=4	-1		1	1
+il=1
+
+[RMS ZEST 42]
+ty=M	0
+na=farba do oznakowania poziomego - zestaw	0	
+id=	27	
+jm=kpl.	000
+ce=1007					0		
+cw=950	PLN	950
+wa=1007
+kz=4	-1		1	1
+il=1
+
+[RMS ZEST 43]
+ty=S	0
+na=miernik wielofunkcyjny instalacji	0	
+id=	15	
+jm=kpl.	000
+ce=20					0		
+cw=20	PLN	20
+wa=20
+il=1
+
+[ELEMENT 1]
+na=1. Roboty przygotowawcze i ziemne
+wa=7570,67
+kn=1406,16	382,66	2414
+wn=2597,71	770,14
+id=5025
+nu=1
+
+[PODSUMOWANIE]
+wa=
+kb=4202,82	1406,16	382,66	2414	0	0	0	
+na=2597,71	956,19	0	1641,52	0	0	0	3820,16	Kp	Koszty poœrednie	68% (R+S)
+na=770,14	283,48	0	486,66	0	0	0	6417,87	Z	Zysk	12% (R+S+Kp(R+S))
+wc=7570,67	2645,83	382,66	4542,18	0	0	0	
+
+[POZYCJA]
+id=5000
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=Obs³uga geodezyjna - wytyczenie trasy i posadowieñ oraz inwentaryzacja powykonawcza linii kablowej (us³uga obca)
+uw=kalk. w³asna; nak³ady szacunkowe - zweryfikowaæ z katalogiem; Us³uga geodety ujêta w S; obmiar: 1
+op=0	1	0	0	0	0	0	0	0
+nu=1
+ob=1	1		1
+jm=kpl.	000
+kj=0	0	2200
+cj=4139,52		0	0	4139,52
+cjw=		0	
+kjw=			0	0	0
+wn=1496	443,52
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=2200	0	0	2200	0	0	0	
+na=1496	0	0	1496	0	0	0	2200	Kp	Koszty poœrednie	68% (R+S)
+na=443,52	0	0	443,52	0	0	0	3696	Z	Zysk	12% (R+S+Kp(R+S))
+wc=4139,52	0	0	4139,52	0	0	0	
+pr=2
+kbj=2200	0	0	2200	0	0	0	
+naj=1496	0	0	1496	0	0	0	2200	Kp	Koszty poœrednie	68% (R+S)
+naj=443,52	0	0	443,52	0	0	0	3696	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=4139,52	0	0	4139,52	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=1
+jm=kpl.	000
+pm=3
+wo=0	1	1				0
+
+[PRZEDMIAR]
+wo=1	1	1						
+
+[RMS 2]
+id=5001
+nz=1	0	1	
+np=0	0	0
+wa=2200
+wb=4139,52
+il=1
+uw=
+kj=2200
+ij=1	1
+
+[POZYCJA]
+id=5002
+pd=	KNR	4-04 1103-04	4-04	1103-04		1
+pd5=	KATSRC_UNDEF	KNR 4-04 1103-04	
+na=Rozebranie nawierzchni z kostki brukowej betonowej gr. 8 cm na podsypce piaskowej z od³o¿eniem do ponownego wbudowania
+uw=podstawa: KNR 4-04 1103-04 (analogia); nak³ady szacunkowe - zweryfikowaæ z katalogiem; Sprawdziæ nr tablicy w Normie; obmiar: wykop 6,0x0,5=3,00; fund. ³adowarki 1,6x1,4=2,24; ZCh 1,0x0,8=0,80; s³upki+znak 0,50; zaokr.
+op=0	1	0	0	0	0	0	0	0
+nu=2
+ob=7	7		1
+jm=m2	050
+kj=15,5	0	0
+cj=29,16		29,165	0	0
+cjw=		0	
+kjw=			0	0	0
+wn=73,78	21,87
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=108,5	108,5	0	0	0	0	0	
+na=73,78	73,78	0	0	0	0	0	108,5	Kp	Koszty poœrednie	68% (R+S)
+na=21,87	21,87	0	0	0	0	0	182,28	Z	Zysk	12% (R+S+Kp(R+S))
+wc=204,15	204,15	0	0	0	0	0	
+pr=2
+kbj=15,5	15,5	0	0	0	0	0	
+naj=10,54	10,54	0	0	0	0	0	15,5	Kp	Koszty poœrednie	68% (R+S)
+naj=3,125	3,125	0	0	0	0	0	26,04	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=29,165	29,165	0	0	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=7
+jm=m2	050
+pm=3
+wo=0	7	7				0
+
+[PRZEDMIAR]
+wo=7	1	7						
+
+[RMS 1]
+id=5003
+nz=0,25	0	0,25	
+np=0	0	0
+wa=108,5
+wb=204,15
+il=1,75
+uw=
+kj=15,5
+ij=0,25	0,25
+
+[POZYCJA]
+id=5004
+pd=	KNNR	5 0701-03	5	0701-03		1
+pd5=	KATSRC_UNDEF	KNNR 5 0701-03	
+na=Rêczne kopanie rowów dla kabli g³êb. 0,9 m, szer. 0,4 m, grunt kat. III (zbli¿enia z uzbrojeniem)
+uw=nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: 6,0x0,4x0,9=2,16
+op=0	1	0	0	0	0	0	0	0
+nu=3
+ob=2,2	2,2		1
+jm=m3	060
+kj=179,8	0	0
+cj=338,31		338,312	0	0
+cjw=		0	
+kjw=			0	0	0
+wn=268,98	79,74
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=395,56	395,56	0	0	0	0	0	
+na=268,98	268,98	0	0	0	0	0	395,56	Kp	Koszty poœrednie	68% (R+S)
+na=79,74	79,74	0	0	0	0	0	664,54	Z	Zysk	12% (R+S+Kp(R+S))
+wc=744,29	744,29	0	0	0	0	0	
+pr=2
+kbj=179,8	179,8	0	0	0	0	0	
+naj=122,264	122,264	0	0	0	0	0	179,8	Kp	Koszty poœrednie	68% (R+S)
+naj=36,248	36,248	0	0	0	0	0	302,064	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=338,312	338,312	0	0	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=2,2
+jm=m3	060
+pm=3
+wo=0	2,2	2,2				0
+
+[PRZEDMIAR]
+wo=2,2	1	2,2						
+
+[RMS 1]
+id=5005
+nz=2,9	0	2,9	
+np=0	0	0
+wa=395,56
+wb=744,29
+il=6,38
+uw=
+kj=179,8
+ij=2,9	2,9
+
+[POZYCJA]
+id=5006
+pd=	KNNR	5 0701-03	5	0701-03		1
+pd5=	KATSRC_UNDEF	KNNR 5 0701-03	
+na=Rêczne wykopy pod fundament ³adowarki, z³¹cze ZCh i s³upek znaku, grunt kat. III
+uw=podstawa: KNNR 5 0701-03 (analogia); nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: 1,6x1,4x0,7=1,57; 1,0x0,8x0,7=0,56; znak 0,20
+op=0	1	0	0	0	0	0	0	0
+nu=4
+ob=2,4	2,4		1
+jm=m3	060
+kj=179,8	0	0
+cj=338,31		338,312	0	0
+cjw=		0	
+kjw=			0	0	0
+wn=293,43	86,99
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=431,52	431,52	0	0	0	0	0	
+na=293,43	293,43	0	0	0	0	0	431,52	Kp	Koszty poœrednie	68% (R+S)
+na=86,99	86,99	0	0	0	0	0	724,95	Z	Zysk	12% (R+S+Kp(R+S))
+wc=811,95	811,95	0	0	0	0	0	
+pr=2
+kbj=179,8	179,8	0	0	0	0	0	
+naj=122,264	122,264	0	0	0	0	0	179,8	Kp	Koszty poœrednie	68% (R+S)
+naj=36,248	36,248	0	0	0	0	0	302,064	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=338,312	338,312	0	0	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=2,4
+jm=m3	060
+pm=3
+wo=0	2,4	2,4				0
+
+[PRZEDMIAR]
+wo=2,4	1	2,4						
+
+[RMS 1]
+id=5007
+nz=2,9	0	2,9	
+np=0	0	0
+wa=431,52
+wb=811,95
+il=6,96
+uw=
+kj=179,8
+ij=2,9	2,9
+
+[POZYCJA]
+id=5008
+pd=	KNNR	5 0704-01	5	0704-01		1
+pd5=	KATSRC_UNDEF	KNNR 5 0704-01	
+na=Nasypanie warstwy piasku na dno rowu i nad kablem (2x10 cm), rów szer. do 0,4 m
+uw=nak³ady szacunkowe - zweryfikowaæ z katalogiem; M: piasek ~0,08 m3/m; obmiar: trasa wykopu
+op=0	1	0	0	0	0	0	0	0
+nu=5
+ob=6	6		1
+jm=m	040
+kj=1,86	8,48	0
+cj=11,98		3,5	8,48	0
+cjw=		0	
+kjw=			0	0	0
+wn=7,59	2,25
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=62,04	11,16	50,88	0	0	0	0	
+na=7,59	7,59	0	0	0	0	0	11,16	Kp	Koszty poœrednie	68% (R+S)
+na=2,25	2,25	0	0	0	0	0	18,75	Z	Zysk	12% (R+S+Kp(R+S))
+wc=71,88	21	50,88	0	0	0	0	
+pr=2
+kbj=10,34	1,86	8,48	0	0	0	0	
+naj=1,265	1,265	0	0	0	0	0	1,86	Kp	Koszty poœrednie	68% (R+S)
+naj=0,375	0,375	0	0	0	0	0	3,125	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=11,98	3,5	8,48	0	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=6
+jm=m	040
+pm=3
+wo=0	6	6				0
+
+[PRZEDMIAR]
+wo=6	1	6						
+
+[RMS 1]
+id=5009
+nz=0,03	0	0,03	
+np=0	0	0
+wa=11,16
+wb=21
+il=0,18
+uw=
+kj=1,86
+ij=0,03	0,03
+
+[RMS 3]
+id=5010
+nz=1	0	1	
+np=0	0	0
+wa=50,88
+wb=50,88
+il=6
+uw=
+kj=8,48
+ij=1	1
+
+[POZYCJA]
+id=5011
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=U³o¿enie folii kalandrowanej niebieskiej szer. 20 cm, 20 cm nad kablem
+uw=kalk. w³asna; nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: trasa wykopu
+op=0	1	0	0	0	0	0	0	0
+nu=6
+ob=6	6		1
+jm=m	040
+kj=0,62	1,59	0
+cj=2,76		1,167	1,59	0
+cjw=		0	
+kjw=			0	0	0
+wn=2,53	0,75
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=13,26	3,72	9,54	0	0	0	0	
+na=2,53	2,53	0	0	0	0	0	3,72	Kp	Koszty poœrednie	68% (R+S)
+na=0,75	0,75	0	0	0	0	0	6,25	Z	Zysk	12% (R+S+Kp(R+S))
+wc=16,54	7	9,54	0	0	0	0	
+pr=2
+kbj=2,21	0,62	1,59	0	0	0	0	
+naj=0,422	0,422	0	0	0	0	0	0,62	Kp	Koszty poœrednie	68% (R+S)
+naj=0,125	0,125	0	0	0	0	0	1,042	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=2,757	1,167	1,59	0	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=6
+jm=m	040
+pm=3
+wo=0	6	6				0
+
+[PRZEDMIAR]
+wo=6	1	6						
+
+[RMS 1]
+id=5012
+nz=0,01	0	0,01	
+np=0	0	0
+wa=3,72
+wb=7
+il=0,06
+uw=
+kj=0,62
+ij=0,01	0,01
+
+[RMS 4]
+id=5013
+nz=1	0	1	
+np=0	0	0
+wa=9,54
+wb=9,54
+il=6
+uw=
+kj=1,59
+ij=1	1
+
+[POZYCJA]
+id=5014
+pd=	KNNR	5 0703-03	5	0703-03		1
+pd5=	KATSRC_UNDEF	KNNR 5 0703-03	
+na=Zasypanie rowów i obsypanie fundamentów gruntem z zagêszczeniem warstwami
+uw=nak³ady szacunkowe - zweryfikowaæ z katalogiem; S: zagêszczarka; obmiar: 2,2+2,4-piasek 0,5-kubatura fund./ZCh 1,6
+op=0	1	0	0	0	0	0	0	0
+nu=7
+ob=2,5	2,5		1
+jm=m3	060
+kj=62	0	8
+cj=131,71		116,659	0	15,053
+cjw=		0	
+kjw=			0	0	0
+wn=119	35,28
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=175	155	0	20	0	0	0	
+na=119	105,4	0	13,6	0	0	0	175	Kp	Koszty poœrednie	68% (R+S)
+na=35,28	31,25	0	4,03	0	0	0	294	Z	Zysk	12% (R+S+Kp(R+S))
+wc=329,28	291,65	0	37,63	0	0	0	
+pr=2
+kbj=70	62	0	8	0	0	0	
+naj=47,6	42,16	0	5,44	0	0	0	70	Kp	Koszty poœrednie	68% (R+S)
+naj=14,112	12,499	0	1,613	0	0	0	117,6	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=131,712	116,659	0	15,053	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=2,5
+jm=m3	060
+pm=3
+wo=0	2,5	2,5				0
+
+[PRZEDMIAR]
+wo=2,5	1	2,5						
+
+[RMS 1]
+id=5015
+nz=1	0	1	
+np=0	0	0
+wa=155
+wb=291,65
+il=2,5
+uw=
+kj=62
+ij=1	1
+
+[RMS 5]
+id=5016
+nz=1	0	1	
+np=0	0	0
+wa=20
+wb=37,63
+il=2,5
+uw=
+kj=8
+ij=1	1
+
+[POZYCJA]
+id=5017
+pd=	KNR	4-01 0108-09	4-01	0108-09		1
+pd5=	KATSRC_UNDEF	KNR 4-01 0108-09	
+na=Za³adunek i wywóz nadmiaru gruntu samochodem samowy³adowczym z utylizacj¹
+uw=podstawa: KNR 4-01 0108-09 + 0108-10 (analogia); nak³ady szacunkowe - zweryfikowaæ z katalogiem; M: op³ata za sk³adowanie; obmiar: kubatura fundamentu, ZCh, rur, piasku
+op=0	1	0	0	0	0	0	0	0
+nu=8
+ob=2	2		1
+jm=m3	060
+kj=31	42,4	90
+cj=270,07		58,33	42,4	169,344
+cjw=		0	
+kjw=			0	0	0
+wn=164,56	48,79
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=326,8	62	84,8	180	0	0	0	
+na=164,56	42,16	0	122,4	0	0	0	242	Kp	Koszty poœrednie	68% (R+S)
+na=48,79	12,5	0	36,29	0	0	0	406,56	Z	Zysk	12% (R+S+Kp(R+S))
+wc=540,15	116,66	84,8	338,69	0	0	0	
+pr=2
+kbj=163,4	31	42,4	90	0	0	0	
+naj=82,28	21,08	0	61,2	0	0	0	121	Kp	Koszty poœrednie	68% (R+S)
+naj=24,394	6,25	0	18,144	0	0	0	203,28	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=270,074	58,33	42,4	169,344	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=2
+jm=m3	060
+pm=3
+wo=0	2	2				0
+
+[PRZEDMIAR]
+wo=2	1	2						
+
+[RMS 1]
+id=5018
+nz=0,5	0	0,5	
+np=0	0	0
+wa=62
+wb=116,66
+il=1
+uw=
+kj=31
+ij=0,5	0,5
+
+[RMS 6]
+id=5019
+nz=1	0	1	
+np=0	0	0
+wa=84,8
+wb=84,8
+il=2
+uw=
+kj=42,4
+ij=1	1
+
+[RMS 7]
+id=5020
+nz=1	0	1	
+np=0	0	0
+wa=180
+wb=338,69
+il=2
+uw=
+kj=90
+ij=1	1
+
+[POZYCJA]
+id=5021
+pd=	KNR	2-31 0511-03	2-31	0511-03		1
+pd5=	KATSRC_UNDEF	KNR 2-31 0511-03	
+na=Odtworzenie nawierzchni z kostki brukowej betonowej gr. 8 cm na podsypce cem.-piask. (kostka z odzysku, uzupe³nienie ~20%)
+uw=podstawa: KNR 2-31 0511-03 (analogia); nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: jak rozbiórka
+op=0	1	0	0	0	0	0	0	0
+nu=9
+ob=7	7		1
+jm=m2	050
+kj=34,1	33,92	2
+cj=101,85		64,163	33,92	3,763
+cjw=		0	
+kjw=			0	0	0
+wn=171,84	50,94
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=490,14	238,7	237,44	14	0	0	0	
+na=171,84	162,32	0	9,52	0	0	0	252,7	Kp	Koszty poœrednie	68% (R+S)
+na=50,94	48,12	0	2,82	0	0	0	424,54	Z	Zysk	12% (R+S+Kp(R+S))
+wc=712,92	449,14	237,44	26,34	0	0	0	
+pr=2
+kbj=70,02	34,1	33,92	2	0	0	0	
+naj=24,548	23,188	0	1,36	0	0	0	36,1	Kp	Koszty poœrednie	68% (R+S)
+naj=7,278	6,875	0	0,403	0	0	0	60,648	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=101,846	64,163	33,92	3,763	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=7
+jm=m2	050
+pm=3
+wo=0	7	7				0
+
+[PRZEDMIAR]
+wo=7	1	7						
+
+[RMS 1]
+id=5022
+nz=0,55	0	0,55	
+np=0	0	0
+wa=238,7
+wb=449,14
+il=3,85
+uw=
+kj=34,1
+ij=0,55	0,55
+
+[RMS 8]
+id=5023
+nz=1	0	1	
+np=0	0	0
+wa=237,44
+wb=237,44
+il=7
+uw=
+kj=33,92
+ij=1	1
+
+[RMS 9]
+id=5024
+nz=1	0	1	
+np=0	0	0
+wa=14
+wb=26,34
+il=7
+uw=
+kj=2
+ij=1	1
+
+[ELEMENT 1]
+na=2. Przepusty i trasa w budynku
+wa=5519,08
+kn=372	3031,6	950
+wn=898,96	266,52
+id=5037
+nu=2
+
+[PODSUMOWANIE]
+wa=
+kb=4353,6	372	3031,6	950	0	0	0	
+na=898,96	252,96	0	646	0	0	0	1322	Kp	Koszty poœrednie	68% (R+S)
+na=266,52	75	0	191,52	0	0	0	2220,96	Z	Zysk	12% (R+S+Kp(R+S))
+wc=5519,08	699,96	3031,6	1787,52	0	0	0	
+
+[POZYCJA]
+id=5026
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=Przewiert wiertnic¹ diamentow¹ fi  ~180 mm przez murek oporowy ¿elbetowy (od zewn¹trz, niewidoczny z poz. 0)
+uw=kalk. w³asna; nak³ady szacunkowe - zweryfikowaæ z katalogiem; Us³uga - S; obmiar: 1
+op=0	1	0	0	0	0	0	0	0
+nu=1
+ob=1	1		1
+jm=szt.	020
+kj=0	0	950
+cj=1787,52		0	0	1787,52
+cjw=		0	
+kjw=			0	0	0
+wn=646	191,52
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=950	0	0	950	0	0	0	
+na=646	0	0	646	0	0	0	950	Kp	Koszty poœrednie	68% (R+S)
+na=191,52	0	0	191,52	0	0	0	1596	Z	Zysk	12% (R+S+Kp(R+S))
+wc=1787,52	0	0	1787,52	0	0	0	
+pr=2
+kbj=950	0	0	950	0	0	0	
+naj=646	0	0	646	0	0	0	950	Kp	Koszty poœrednie	68% (R+S)
+naj=191,52	0	0	191,52	0	0	0	1596	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=1787,52	0	0	1787,52	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=1
+jm=szt.	020
+pm=3
+wo=0	1	1				0
+
+[PRZEDMIAR]
+wo=1	1	1						
+
+[RMS 10]
+id=5027
+nz=1	0	1	
+np=0	0	0
+wa=950
+wb=1787,52
+il=1
+uw=
+kj=950
+ij=1	1
+
+[POZYCJA]
+id=5028
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=Monta¿ przepustu gazo- i wodoszczelnego Hauff HRD150 SG 9x6-25 b40 A2/EPDM55 w przewiercie, dopasowanie pierœcieni
+uw=kalk. w³asna; nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: 1
+op=0	1	0	0	0	0	0	0	0
+nu=2
+ob=1	1		1
+jm=kpl.	000
+kj=124	2067	0
+cj=2300,32		233,318	2067	0
+cjw=		0	
+kjw=			0	0	0
+wn=84,32	25
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=2191	124	2067	0	0	0	0	
+na=84,32	84,32	0	0	0	0	0	124	Kp	Koszty poœrednie	68% (R+S)
+na=25	25	0	0	0	0	0	208,32	Z	Zysk	12% (R+S+Kp(R+S))
+wc=2300,32	233,32	2067	0	0	0	0	
+pr=2
+kbj=2191	124	2067	0	0	0	0	
+naj=84,32	84,32	0	0	0	0	0	124	Kp	Koszty poœrednie	68% (R+S)
+naj=24,998	24,998	0	0	0	0	0	208,32	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=2300,318	233,318	2067	0	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=1
+jm=kpl.	000
+pm=3
+wo=0	1	1				0
+
+[PRZEDMIAR]
+wo=1	1	1						
+
+[RMS 1]
+id=5029
+nz=2	0	2	
+np=0	0	0
+wa=124
+wb=233,32
+il=2
+uw=
+kj=124
+ij=2	2
+
+[RMS 11]
+id=5030
+nz=1	0	1	
+np=0	0	0
+wa=2067
+wb=2067
+il=1
+uw=
+kj=2067
+ij=1	1
+
+[POZYCJA]
+id=5031
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=Uszczelnienie przejœæ kablowych mas¹ ognioochronn¹ REI 120 (œciany/szacht) z oznakowaniem przejœcia
+uw=kalk. w³asna; nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: 2
+op=0	1	0	0	0	0	0	0	0
+nu=3
+ob=2	2		1
+jm=kpl.	000
+kj=93	402,8	0
+cj=577,79		174,989	402,8	0
+cjw=		0	
+kjw=			0	0	0
+wn=126,48	37,5
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=991,6	186	805,6	0	0	0	0	
+na=126,48	126,48	0	0	0	0	0	186	Kp	Koszty poœrednie	68% (R+S)
+na=37,5	37,5	0	0	0	0	0	312,48	Z	Zysk	12% (R+S+Kp(R+S))
+wc=1155,58	349,98	805,6	0	0	0	0	
+pr=2
+kbj=495,8	93	402,8	0	0	0	0	
+naj=63,24	63,24	0	0	0	0	0	93	Kp	Koszty poœrednie	68% (R+S)
+naj=18,749	18,749	0	0	0	0	0	156,24	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=577,789	174,989	402,8	0	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=2
+jm=kpl.	000
+pm=3
+wo=0	2	2				0
+
+[PRZEDMIAR]
+wo=2	1	2						
+
+[RMS 1]
+id=5032
+nz=1,5	0	1,5	
+np=0	0	0
+wa=186
+wb=349,98
+il=3
+uw=
+kj=93
+ij=1,5	1,5
+
+[RMS 12]
+id=5033
+nz=1	0	1	
+np=0	0	0
+wa=805,6
+wb=805,6
+il=2
+uw=
+kj=402,8
+ij=1	1
+
+[POZYCJA]
+id=5034
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=Zabezpieczenie kabli na wyjœciu z szachtu przed ostrymi krawêdziami (profil ochronny/rura dzielona)
+uw=kalk. w³asna; nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: 1
+op=0	1	0	0	0	0	0	0	0
+nu=4
+ob=1	1		1
+jm=kpl.	000
+kj=62	159	0
+cj=275,66		116,659	159	0
+cjw=		0	
+kjw=			0	0	0
+wn=42,16	12,5
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=221	62	159	0	0	0	0	
+na=42,16	42,16	0	0	0	0	0	62	Kp	Koszty poœrednie	68% (R+S)
+na=12,5	12,5	0	0	0	0	0	104,16	Z	Zysk	12% (R+S+Kp(R+S))
+wc=275,66	116,66	159	0	0	0	0	
+pr=2
+kbj=221	62	159	0	0	0	0	
+naj=42,16	42,16	0	0	0	0	0	62	Kp	Koszty poœrednie	68% (R+S)
+naj=12,499	12,499	0	0	0	0	0	104,16	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=275,659	116,659	159	0	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=1
+jm=kpl.	000
+pm=3
+wo=0	1	1				0
+
+[PRZEDMIAR]
+wo=1	1	1						
+
+[RMS 1]
+id=5035
+nz=1	0	1	
+np=0	0	0
+wa=62
+wb=116,66
+il=1
+uw=
+kj=62
+ij=1	1
+
+[RMS 13]
+id=5036
+nz=1	0	1	
+np=0	0	0
+wa=159
+wb=159
+il=1
+uw=
+kj=159
+ij=1	1
+
+[ELEMENT 1]
+na=3. Linie kablowe nn-0,4 kV
+wa=18513,2
+kn=3028,08	12691,38	66
+wn=2103,97	623,77
+id=5075
+nu=3
+
+[PODSUMOWANIE]
+wa=
+kb=15785,46	3028,08	12691,38	66	0	0	0	
+na=2103,97	2059,09	0	44,88	0	0	0	3094,08	Kp	Koszty poœrednie	68% (R+S)
+na=623,77	610,46	0	13,31	0	0	0	5198,05	Z	Zysk	12% (R+S+Kp(R+S))
+wc=18513,2	5697,64	12691,38	124,19	0	0	0	
+
+[POZYCJA]
+id=5038
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=Uk³adanie kabli 1-¿y³. NA2XH-J 1x120 mm2 na istniej¹cych drabinach kablowych i w szachcie, w uk³adzie trójk¹tnym, mocowanie uchwytami/opaskami
+uw=KNNR 5 0105 / KNR 5-08 (do weryf.); nak³ady szacunkowe - zweryfikowaæ z katalogiem; M: kabel ~24 z³/m + mocowania; obmiar: 9 ¿y³ x (23 m trasy + 2 m zapasu) = 225
+op=0	1	0	0	0	0	0	0	0
+nu=1
+ob=225	225		1
+jm=m	040
+kj=4,96	27,56	0
+cj=36,89		9,333	27,56	0
+cjw=		0	
+kjw=			0	0	0
+wn=758,88	224,99
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=7317	1116	6201	0	0	0	0	
+na=758,88	758,88	0	0	0	0	0	1116	Kp	Koszty poœrednie	68% (R+S)
+na=224,99	224,99	0	0	0	0	0	1874,88	Z	Zysk	12% (R+S+Kp(R+S))
+wc=8300,87	2099,87	6201	0	0	0	0	
+pr=2
+kbj=32,52	4,96	27,56	0	0	0	0	
+naj=3,373	3,373	0	0	0	0	0	4,96	Kp	Koszty poœrednie	68% (R+S)
+naj=1	1	0	0	0	0	0	8,333	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=36,893	9,333	27,56	0	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=225
+jm=m	040
+pm=3
+wo=0	225	225				0
+
+[PRZEDMIAR]
+wo=225	1	225						
+
+[RMS 1]
+id=5039
+nz=0,08	0	0,08	
+np=0	0	0
+wa=1116
+wb=2099,87
+il=18
+uw=
+kj=4,96
+ij=0,08	0,08
+
+[RMS 14]
+id=5040
+nz=1	0	1	
+np=0	0	0
+wa=6201
+wb=6201
+il=225
+uw=
+kj=27,56
+ij=1	1
+
+[POZYCJA]
+id=5041
+pd=	KNNR	5 0709-01	5	0709-01		1
+pd5=	KATSRC_UNDEF	KNNR 5 0709-01	
+na=Wci¹ganie kabli 1-¿y³. NA2XH-J 1x120 mm2 do rury os³onowej w wykopie i do z³¹cza
+uw=podstawa: KNNR 5 0709-01 (do weryf.); nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: 9 x 9 m = 81 (razem 306 m = 9x34 m wg obliczeñ)
+op=0	1	0	0	0	0	0	0	0
+nu=2
+ob=81	81		1
+jm=m	040
+kj=3,72	25,44	0
+cj=32,44		7	25,44	0
+cjw=		0	
+kjw=			0	0	0
+wn=204,9	60,75
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=2361,96	301,32	2060,64	0	0	0	0	
+na=204,9	204,9	0	0	0	0	0	301,32	Kp	Koszty poœrednie	68% (R+S)
+na=60,75	60,75	0	0	0	0	0	506,22	Z	Zysk	12% (R+S+Kp(R+S))
+wc=2627,6	566,96	2060,64	0	0	0	0	
+pr=2
+kbj=29,16	3,72	25,44	0	0	0	0	
+naj=2,53	2,53	0	0	0	0	0	3,72	Kp	Koszty poœrednie	68% (R+S)
+naj=0,75	0,75	0	0	0	0	0	6,25	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=32,44	7	25,44	0	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=81
+jm=m	040
+pm=3
+wo=0	81	81				0
+
+[PRZEDMIAR]
+wo=81	1	81						
+
+[RMS 1]
+id=5042
+nz=0,06	0	0,06	
+np=0	0	0
+wa=301,32
+wb=566,96
+il=4,86
+uw=
+kj=3,72
+ij=0,06	0,06
+
+[RMS 15]
+id=5043
+nz=1	0	1	
+np=0	0	0
+wa=2060,64
+wb=2060,64
+il=81
+uw=
+kj=25,44
+ij=1	1
+
+[POZYCJA]
+id=5044
+pd=	KNNR	5 0705-02	5	0705-02		1
+pd5=	KATSRC_UNDEF	KNNR 5 0705-02	
+na=Rura os³onowa DVR fi 160 niebieska w wykopie i wprowadzenie do ³adowarki
+uw=nak³ady szacunkowe - zweryfikowaæ z katalogiem; W zestawieniu projektu tylko 3 m; obmiar: 5 m wykop + 1 m + 3 m wprowadzenie
+op=0	1	0	0	0	0	0	0	0
+nu=3
+ob=9	9		1
+jm=m	040
+kj=7,44	25,44	0
+cj=39,44		13,999	25,44	0
+cjw=		0	
+kjw=			0	0	0
+wn=45,53	13,5
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=295,92	66,96	228,96	0	0	0	0	
+na=45,53	45,53	0	0	0	0	0	66,96	Kp	Koszty poœrednie	68% (R+S)
+na=13,5	13,5	0	0	0	0	0	112,49	Z	Zysk	12% (R+S+Kp(R+S))
+wc=354,95	125,99	228,96	0	0	0	0	
+pr=2
+kbj=32,88	7,44	25,44	0	0	0	0	
+naj=5,059	5,059	0	0	0	0	0	7,44	Kp	Koszty poœrednie	68% (R+S)
+naj=1,5	1,5	0	0	0	0	0	12,499	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=39,439	13,999	25,44	0	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=9
+jm=m	040
+pm=3
+wo=0	9	9				0
+
+[PRZEDMIAR]
+wo=9	1	9						
+
+[RMS 1]
+id=5045
+nz=0,12	0	0,12	
+np=0	0	0
+wa=66,96
+wb=125,99
+il=1,08
+uw=
+kj=7,44
+ij=0,12	0,12
+
+[RMS 16]
+id=5046
+nz=1	0	1	
+np=0	0	0
+wa=228,96
+wb=228,96
+il=9
+uw=
+kj=25,44
+ij=1	1
+
+[POZYCJA]
+id=5047
+pd=	KNNR	5 0709-01	5	0709-01		1
+pd5=	KATSRC_UNDEF	KNNR 5 0709-01	
+na=Wci¹ganie kabli 1-¿y³. YKXS 1x185 mm2 do rury os³onowej, ZCh - ³adowarka
+uw=podstawa: KNNR 5 0709-01 (do weryf.); nak³ady szacunkowe - zweryfikowaæ z katalogiem; M: Cu 1x185 ~98 z³/m; obmiar: 5 ¿y³ x 7 m = 35
+op=0	1	0	0	0	0	0	0	0
+nu=4
+ob=35	35		1
+jm=m	040
+kj=5,58	103,88	0
+cj=114,38		10,499	103,88	0
+cjw=		0	
+kjw=			0	0	0
+wn=132,8	39,37
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=3831,1	195,3	3635,8	0	0	0	0	
+na=132,8	132,8	0	0	0	0	0	195,3	Kp	Koszty poœrednie	68% (R+S)
+na=39,37	39,37	0	0	0	0	0	328,1	Z	Zysk	12% (R+S+Kp(R+S))
+wc=4003,28	367,48	3635,8	0	0	0	0	
+pr=2
+kbj=109,46	5,58	103,88	0	0	0	0	
+naj=3,794	3,794	0	0	0	0	0	5,58	Kp	Koszty poœrednie	68% (R+S)
+naj=1,125	1,125	0	0	0	0	0	9,374	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=114,379	10,499	103,88	0	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=35
+jm=m	040
+pm=3
+wo=0	35	35				0
+
+[PRZEDMIAR]
+wo=35	1	35						
+
+[RMS 1]
+id=5048
+nz=0,09	0	0,09	
+np=0	0	0
+wa=195,3
+wb=367,48
+il=3,15
+uw=
+kj=5,58
+ij=0,09	0,09
+
+[RMS 17]
+id=5049
+nz=1	0	1	
+np=0	0	0
+wa=3635,8
+wb=3635,8
+il=35
+uw=
+kj=103,88
+ij=1	1
+
+[POZYCJA]
+id=5050
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=Kabel teleinformatyczny zewn. ¿elowany FTPw kat. 5e F/UTP 4x2x0,5 w rurze, wraz z zakoñczeniem
+uw=KNNR 5 0709 (analogia); nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: 15
+op=0	1	0	0	0	0	0	0	0
+nu=5
+ob=15	15		1
+jm=m	040
+kj=1,86	5,3	0
+cj=8,8		3,5	5,3	0
+cjw=		0	
+kjw=			0	0	0
+wn=18,97	5,62
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=107,4	27,9	79,5	0	0	0	0	
+na=18,97	18,97	0	0	0	0	0	27,9	Kp	Koszty poœrednie	68% (R+S)
+na=5,62	5,62	0	0	0	0	0	46,87	Z	Zysk	12% (R+S+Kp(R+S))
+wc=132	52,5	79,5	0	0	0	0	
+pr=2
+kbj=7,16	1,86	5,3	0	0	0	0	
+naj=1,265	1,265	0	0	0	0	0	1,86	Kp	Koszty poœrednie	68% (R+S)
+naj=0,375	0,375	0	0	0	0	0	3,125	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=8,8	3,5	5,3	0	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=15
+jm=m	040
+pm=3
+wo=0	15	15				0
+
+[PRZEDMIAR]
+wo=15	1	15						
+
+[RMS 1]
+id=5051
+nz=0,03	0	0,03	
+np=0	0	0
+wa=27,9
+wb=52,5
+il=0,45
+uw=
+kj=1,86
+ij=0,03	0,03
+
+[RMS 18]
+id=5052
+nz=1	0	1	
+np=0	0	0
+wa=79,5
+wb=79,5
+il=15
+uw=
+kj=5,3
+ij=1	1
+
+[POZYCJA]
+id=5053
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=Koñcówki kablowe bimetaliczne Al/Cu 120 mm2 zaprasowywane, z koszulk¹ termokurczliw¹, przykrêcenie w RGNN1
+uw=KNNR 5 0719 (do weryf.); nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: 9
+op=0	1	0	0	0	0	0	0	0
+nu=6
+ob=9	9		1
+jm=szt.	020
+kj=27,9	23,32	1
+cj=77,7		52,497	23,32	1,882
+cjw=		0	
+kjw=			0	0	0
+wn=176,87	52,44
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=469,98	251,1	209,88	9	0	0	0	
+na=176,87	170,75	0	6,12	0	0	0	260,1	Kp	Koszty poœrednie	68% (R+S)
+na=52,44	50,62	0	1,81	0	0	0	436,97	Z	Zysk	12% (R+S+Kp(R+S))
+wc=699,28	472,47	209,88	16,93	0	0	0	
+pr=2
+kbj=52,22	27,9	23,32	1	0	0	0	
+naj=19,652	18,972	0	0,68	0	0	0	28,9	Kp	Koszty poœrednie	68% (R+S)
+naj=5,826	5,625	0	0,202	0	0	0	48,552	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=77,698	52,497	23,32	1,882	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=9
+jm=szt.	020
+pm=3
+wo=0	9	9				0
+
+[PRZEDMIAR]
+wo=9	1	9						
+
+[RMS 1]
+id=5054
+nz=0,45	0	0,45	
+np=0	0	0
+wa=251,1
+wb=472,47
+il=4,05
+uw=
+kj=27,9
+ij=0,45	0,45
+
+[RMS 19]
+id=5055
+nz=1	0	1	
+np=0	0	0
+wa=209,88
+wb=209,88
+il=9
+uw=
+kj=23,32
+ij=1	1
+
+[RMS 20]
+id=5056
+nz=1	0	1	
+np=0	0	0
+wa=9
+wb=16,93
+il=9
+uw=
+kj=1
+ij=1	1
+
+[POZYCJA]
+id=5057
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=Koñcówki kablowe Cu 185 mm2 rurowe zaprasowywane, przykrêcenie do bloków zacisków ³adowarki
+uw=KNNR 5 0719 (do weryf.); nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: 5
+op=0	1	0	0	0	0	0	0	0
+nu=7
+ob=5	5		1
+jm=szt.	020
+kj=27,9	19,08	1
+cj=73,46		52,497	19,08	1,882
+cjw=		0	
+kjw=			0	0	0
+wn=98,26	29,13
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=239,9	139,5	95,4	5	0	0	0	
+na=98,26	94,86	0	3,4	0	0	0	144,5	Kp	Koszty poœrednie	68% (R+S)
+na=29,13	28,12	0	1,01	0	0	0	242,76	Z	Zysk	12% (R+S+Kp(R+S))
+wc=367,29	262,48	95,4	9,41	0	0	0	
+pr=2
+kbj=47,98	27,9	19,08	1	0	0	0	
+naj=19,652	18,972	0	0,68	0	0	0	28,9	Kp	Koszty poœrednie	68% (R+S)
+naj=5,826	5,625	0	0,202	0	0	0	48,552	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=73,458	52,497	19,08	1,882	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=5
+jm=szt.	020
+pm=3
+wo=0	5	5				0
+
+[PRZEDMIAR]
+wo=5	1	5						
+
+[RMS 1]
+id=5058
+nz=0,45	0	0,45	
+np=0	0	0
+wa=139,5
+wb=262,48
+il=2,25
+uw=
+kj=27,9
+ij=0,45	0,45
+
+[RMS 21]
+id=5059
+nz=1	0	1	
+np=0	0	0
+wa=95,4
+wb=95,4
+il=5
+uw=
+kj=19,08
+ij=1	1
+
+[RMS 22]
+id=5060
+nz=1	0	1	
+np=0	0	0
+wa=5
+wb=9,41
+il=5
+uw=
+kj=1
+ij=1	1
+
+[POZYCJA]
+id=5061
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=Pod³¹czenie ¿y³ kabli do zacisków V-klem VK-2x240 w z³¹czu ZCh (wej. 9 ¿y³, wyj. 5 ¿y³)
+uw=kalk. w³asna; nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: 9 + 5
+op=0	1	0	0	0	0	0	0	0
+nu=8
+ob=14	14		1
+jm=szt.	020
+kj=15,5	0	0
+cj=29,16		29,165	0	0
+cjw=		0	
+kjw=			0	0	0
+wn=147,56	43,75
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=217	217	0	0	0	0	0	
+na=147,56	147,56	0	0	0	0	0	217	Kp	Koszty poœrednie	68% (R+S)
+na=43,75	43,75	0	0	0	0	0	364,56	Z	Zysk	12% (R+S+Kp(R+S))
+wc=408,31	408,31	0	0	0	0	0	
+pr=2
+kbj=15,5	15,5	0	0	0	0	0	
+naj=10,54	10,54	0	0	0	0	0	15,5	Kp	Koszty poœrednie	68% (R+S)
+naj=3,125	3,125	0	0	0	0	0	26,04	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=29,165	29,165	0	0	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=14
+jm=szt.	020
+pm=3
+wo=0	14	14				0
+
+[PRZEDMIAR]
+wo=14	1	14						
+
+[RMS 1]
+id=5062
+nz=0,25	0	0,25	
+np=0	0	0
+wa=217
+wb=408,31
+il=3,5
+uw=
+kj=15,5
+ij=0,25	0,25
+
+[POZYCJA]
+id=5063
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=Pod³¹czenie linii w RGNN1 pole 8 za wy³¹cznikiem Q1.61 DMX3 1600, zmiana nastaw Ir=400 A, Isd=1500 A, koordynacja wy³¹czenia z zarz¹dc¹
+uw=kalk. w³asna; nak³ady szacunkowe - zweryfikowaæ z katalogiem; Praca w obiekcie czynnym; obmiar: 1
+op=0	1	0	0	0	0	0	0	0
+nu=9
+ob=1	1		1
+jm=kpl.	000
+kj=372	84,8	0
+cj=784,76		699,955	84,8	0
+cjw=		0	
+kjw=			0	0	0
+wn=252,96	75
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=456,8	372	84,8	0	0	0	0	
+na=252,96	252,96	0	0	0	0	0	372	Kp	Koszty poœrednie	68% (R+S)
+na=75	75	0	0	0	0	0	624,96	Z	Zysk	12% (R+S+Kp(R+S))
+wc=784,76	699,96	84,8	0	0	0	0	
+pr=2
+kbj=456,8	372	84,8	0	0	0	0	
+naj=252,96	252,96	0	0	0	0	0	372	Kp	Koszty poœrednie	68% (R+S)
+naj=74,995	74,995	0	0	0	0	0	624,96	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=784,755	699,955	84,8	0	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=1
+jm=kpl.	000
+pm=3
+wo=0	1	1				0
+
+[PRZEDMIAR]
+wo=1	1	1						
+
+[RMS 1]
+id=5064
+nz=6	0	6	
+np=0	0	0
+wa=372
+wb=699,96
+il=6
+uw=
+kj=372
+ij=6	6
+
+[RMS 23]
+id=5065
+nz=1	0	1	
+np=0	0	0
+wa=84,8
+wb=84,8
+il=1
+uw=
+kj=84,8
+ij=1	1
+
+[POZYCJA]
+id=5066
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=Oznaczniki kablowe trwa³e (co <=5 m, przejœcia ppo¿., zmiany kierunku, wejœcia do urz¹dzeñ)
+uw=kalk. w³asna; nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: ~30
+op=0	1	0	0	0	0	0	0	0
+nu=10
+ob=30	30		1
+jm=szt.	020
+kj=3,1	3,18	0
+cj=9,01		5,833	3,18	0
+cjw=		0	
+kjw=			0	0	0
+wn=63,24	18,75
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=188,4	93	95,4	0	0	0	0	
+na=63,24	63,24	0	0	0	0	0	93	Kp	Koszty poœrednie	68% (R+S)
+na=18,75	18,75	0	0	0	0	0	156,24	Z	Zysk	12% (R+S+Kp(R+S))
+wc=270,39	174,99	95,4	0	0	0	0	
+pr=2
+kbj=6,28	3,1	3,18	0	0	0	0	
+naj=2,108	2,108	0	0	0	0	0	3,1	Kp	Koszty poœrednie	68% (R+S)
+naj=0,625	0,625	0	0	0	0	0	5,208	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=9,013	5,833	3,18	0	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=30
+jm=szt.	020
+pm=3
+wo=0	30	30				0
+
+[PRZEDMIAR]
+wo=30	1	30						
+
+[RMS 1]
+id=5067
+nz=0,05	0	0,05	
+np=0	0	0
+wa=93
+wb=174,99
+il=1,5
+uw=
+kj=3,1
+ij=0,05	0,05
+
+[RMS 24]
+id=5068
+nz=1	0	1	
+np=0	0	0
+wa=95,4
+wb=95,4
+il=30
+uw=
+kj=3,18
+ij=1	1
+
+[POZYCJA]
+id=5069
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=Badanie linii kablowej nn - ¿y³a kabla 1-¿y³owego (izolacja, ci¹g³oœæ)
+uw=KNNR 5 1302 (do weryf.); nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: 9 + 5
+op=0	1	0	0	0	0	0	0	0
+nu=11
+ob=14	14		1
+jm=szt.	020
+kj=15,5	0	3
+cj=34,81		29,165	0	5,645
+cjw=		0	
+kjw=			0	0	0
+wn=176,12	52,21
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=259	217	0	42	0	0	0	
+na=176,12	147,56	0	28,56	0	0	0	259	Kp	Koszty poœrednie	68% (R+S)
+na=52,21	43,75	0	8,47	0	0	0	435,12	Z	Zysk	12% (R+S+Kp(R+S))
+wc=487,33	408,31	0	79,03	0	0	0	
+pr=2
+kbj=18,5	15,5	0	3	0	0	0	
+naj=12,58	10,54	0	2,04	0	0	0	18,5	Kp	Koszty poœrednie	68% (R+S)
+naj=3,73	3,125	0	0,605	0	0	0	31,08	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=34,81	29,165	0	5,645	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=14
+jm=szt.	020
+pm=3
+wo=0	14	14				0
+
+[PRZEDMIAR]
+wo=14	1	14						
+
+[RMS 1]
+id=5070
+nz=0,25	0	0,25	
+np=0	0	0
+wa=217
+wb=408,31
+il=3,5
+uw=
+kj=15,5
+ij=0,25	0,25
+
+[RMS 25]
+id=5071
+nz=1	0	1	
+np=0	0	0
+wa=42
+wb=79,03
+il=14
+uw=
+kj=3
+ij=1	1
+
+[POZYCJA]
+id=5072
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=Pomiar toru transmisyjnego FTP kat. 5e
+uw=kalk. w³asna; nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: 1
+op=0	1	0	0	0	0	0	0	0
+nu=12
+ob=1	1		1
+jm=szt.	020
+kj=31	0	10
+cj=77,15		58,33	0	18,816
+cjw=		0	
+kjw=			0	0	0
+wn=27,88	8,27
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=41	31	0	10	0	0	0	
+na=27,88	21,08	0	6,8	0	0	0	41	Kp	Koszty poœrednie	68% (R+S)
+na=8,27	6,25	0	2,02	0	0	0	68,88	Z	Zysk	12% (R+S+Kp(R+S))
+wc=77,15	58,33	0	18,82	0	0	0	
+pr=2
+kbj=41	31	0	10	0	0	0	
+naj=27,88	21,08	0	6,8	0	0	0	41	Kp	Koszty poœrednie	68% (R+S)
+naj=8,266	6,25	0	2,016	0	0	0	68,88	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=77,146	58,33	0	18,816	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=1
+jm=szt.	020
+pm=3
+wo=0	1	1				0
+
+[PRZEDMIAR]
+wo=1	1	1						
+
+[RMS 1]
+id=5073
+nz=0,5	0	0,5	
+np=0	0	0
+wa=31
+wb=58,33
+il=0,5
+uw=
+kj=31
+ij=0,5	0,5
+
+[RMS 26]
+id=5074
+nz=1	0	1	
+np=0	0	0
+wa=10
+wb=18,82
+il=1
+uw=
+kj=10
+ij=1	1
+
+[ELEMENT 1]
+na=4. Z³¹cze kablowe ZCh i uziemienie
+wa=16322,81
+kn=818,4	14416	195
+wn=689,11	204,3
+id=5096
+nu=4
+
+[PODSUMOWANIE]
+wa=
+kb=15429,4	818,4	14416	195	0	0	0	
+na=689,11	556,51	0	132,6	0	0	0	1013,4	Kp	Koszty poœrednie	68% (R+S)
+na=204,3	164,99	0	39,31	0	0	0	1702,51	Z	Zysk	12% (R+S+Kp(R+S))
+wc=16322,81	1539,9	14416	366,91	0	0	0	
+
+[POZYCJA]
+id=5076
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=Dostawa i monta¿ z³¹cza kablowego ZCh wolnostoj¹cego, RAL 9005, na fundamencie prefabr. (wyposa¿enie wg rys. E3: RBK2-400 z V-klemami, NH3 400 A, SPD T1+T2 12,5 kA, zabezp. NH2/22x58 gG125, RCD 25/0,03, gniazdo serwisowe, wk³adka WRS-C9-1333)
+uw=KNNR 5 0405 / kalk. (do weryf.); nak³ady szacunkowe - zweryfikowaæ z katalogiem; Cena z³¹cza do potwierdzenia ofert¹ producenta; obmiar: 1
+op=0	1	0	0	0	0	0	0	0
+nu=1
+ob=1	1		1
+jm=kpl.	000
+kj=496	13250	150
+cj=14465,51		933,274	13250	282,24
+cjw=		0	
+kjw=			0	0	0
+wn=439,28	130,23
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=13896	496	13250	150	0	0	0	
+na=439,28	337,28	0	102	0	0	0	646	Kp	Koszty poœrednie	68% (R+S)
+na=130,23	99,99	0	30,24	0	0	0	1085,28	Z	Zysk	12% (R+S+Kp(R+S))
+wc=14465,51	933,27	13250	282,24	0	0	0	
+pr=2
+kbj=13896	496	13250	150	0	0	0	
+naj=439,28	337,28	0	102	0	0	0	646	Kp	Koszty poœrednie	68% (R+S)
+naj=130,234	99,994	0	30,24	0	0	0	1085,28	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=14465,514	933,274	13250	282,24	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=1
+jm=kpl.	000
+pm=3
+wo=0	1	1				0
+
+[PRZEDMIAR]
+wo=1	1	1						
+
+[RMS 1]
+id=5077
+nz=8	0	8	
+np=0	0	0
+wa=496
+wb=933,27
+il=8
+uw=
+kj=496
+ij=8	8
+
+[RMS 27]
+id=5078
+nz=1	0	1	
+np=0	0	0
+wa=13250
+wb=13250
+il=1
+uw=
+kj=13250
+ij=1	1
+
+[RMS 28]
+id=5079
+nz=1	0	1	
+np=0	0	0
+wa=150
+wb=282,24
+il=1
+uw=
+kj=150
+ij=1	1
+
+[POZYCJA]
+id=5080
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=Wk³adki bezpiecznikowe NH3 gF/gG 315 A
+uw=kalk. w³asna; nak³ady szacunkowe - zweryfikowaæ z katalogiem; Wg obliczeñ: 315 A; obmiar: 3
+op=0	1	0	0	0	0	0	0	0
+nu=2
+ob=3	3		1
+jm=szt.	020
+kj=6,2	169,6	0
+cj=181,27		11,666	169,6	0
+cjw=		0	
+kjw=			0	0	0
+wn=12,65	3,75
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=527,4	18,6	508,8	0	0	0	0	
+na=12,65	12,65	0	0	0	0	0	18,6	Kp	Koszty poœrednie	68% (R+S)
+na=3,75	3,75	0	0	0	0	0	31,25	Z	Zysk	12% (R+S+Kp(R+S))
+wc=543,8	35	508,8	0	0	0	0	
+pr=2
+kbj=175,8	6,2	169,6	0	0	0	0	
+naj=4,216	4,216	0	0	0	0	0	6,2	Kp	Koszty poœrednie	68% (R+S)
+naj=1,25	1,25	0	0	0	0	0	10,416	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=181,266	11,666	169,6	0	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=3
+jm=szt.	020
+pm=3
+wo=0	3	3				0
+
+[PRZEDMIAR]
+wo=3	1	3						
+
+[RMS 1]
+id=5081
+nz=0,1	0	0,1	
+np=0	0	0
+wa=18,6
+wb=35
+il=0,3
+uw=
+kj=6,2
+ij=0,1	0,1
+
+[RMS 29]
+id=5082
+nz=1	0	1	
+np=0	0	0
+wa=508,8
+wb=508,8
+il=3
+uw=
+kj=169,6
+ij=1	1
+
+[POZYCJA]
+id=5083
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=Uziom pionowy kompletny St/Cu 5/8" d³. 6 m pogr¹¿any mechanicznie
+uw=KNNR 5 0607 (do weryf.); nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: 1
+op=0	1	0	0	0	0	0	0	0
+nu=3
+ob=1	1		1
+jm=kpl.	000
+kj=155	551,2	40
+cj=918,11		291,648	551,2	75,264
+cjw=		0	
+kjw=			0	0	0
+wn=132,6	39,31
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=746,2	155	551,2	40	0	0	0	
+na=132,6	105,4	0	27,2	0	0	0	195	Kp	Koszty poœrednie	68% (R+S)
+na=39,31	31,25	0	8,06	0	0	0	327,6	Z	Zysk	12% (R+S+Kp(R+S))
+wc=918,11	291,65	551,2	75,26	0	0	0	
+pr=2
+kbj=746,2	155	551,2	40	0	0	0	
+naj=132,6	105,4	0	27,2	0	0	0	195	Kp	Koszty poœrednie	68% (R+S)
+naj=39,312	31,248	0	8,064	0	0	0	327,6	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=918,112	291,648	551,2	75,264	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=1
+jm=kpl.	000
+pm=3
+wo=0	1	1				0
+
+[PRZEDMIAR]
+wo=1	1	1						
+
+[RMS 1]
+id=5084
+nz=2,5	0	2,5	
+np=0	0	0
+wa=155
+wb=291,65
+il=2,5
+uw=
+kj=155
+ij=2,5	2,5
+
+[RMS 30]
+id=5085
+nz=1	0	1	
+np=0	0	0
+wa=551,2
+wb=551,2
+il=1
+uw=
+kj=551,2
+ij=1	1
+
+[RMS 31]
+id=5086
+nz=1	0	1	
+np=0	0	0
+wa=40
+wb=75,26
+il=1
+uw=
+kj=40
+ij=1	1
+
+[POZYCJA]
+id=5087
+pd=	KNNR	5 0602-02	5	0602-02		1
+pd5=	KATSRC_UNDEF	KNNR 5 0602-02	
+na=Bednarka FeZn 40x5 mm uk³adana w wykopie
+uw=nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: 5
+op=0	1	0	0	0	0	0	0	0
+nu=4
+ob=5	5		1
+jm=m	040
+kj=7,44	14,84	0
+cj=28,84		13,999	14,84	0
+cjw=		0	
+kjw=			0	0	0
+wn=25,3	7,5
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=111,4	37,2	74,2	0	0	0	0	
+na=25,3	25,3	0	0	0	0	0	37,2	Kp	Koszty poœrednie	68% (R+S)
+na=7,5	7,5	0	0	0	0	0	62,5	Z	Zysk	12% (R+S+Kp(R+S))
+wc=144,2	70	74,2	0	0	0	0	
+pr=2
+kbj=22,28	7,44	14,84	0	0	0	0	
+naj=5,059	5,059	0	0	0	0	0	7,44	Kp	Koszty poœrednie	68% (R+S)
+naj=1,5	1,5	0	0	0	0	0	12,499	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=28,839	13,999	14,84	0	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=5
+jm=m	040
+pm=3
+wo=0	5	5				0
+
+[PRZEDMIAR]
+wo=5	1	5						
+
+[RMS 1]
+id=5088
+nz=0,12	0	0,12	
+np=0	0	0
+wa=37,2
+wb=70
+il=0,6
+uw=
+kj=7,44
+ij=0,12	0,12
+
+[RMS 32]
+id=5089
+nz=1	0	1	
+np=0	0	0
+wa=74,2
+wb=74,2
+il=5
+uw=
+kj=14,84
+ij=1	1
+
+[POZYCJA]
+id=5090
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=Po³¹czenia uziomu z bednark¹ i bednarki z szyn¹ PE z³¹cza, zabezpieczenie antykorozyjne
+uw=KNNR 5 0606 (do weryf.); nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: 2
+op=0	1	0	0	0	0	0	0	0
+nu=5
+ob=2	2		1
+jm=szt.	020
+kj=24,8	15,9	0
+cj=62,56		46,664	15,9	0
+cjw=		0	
+kjw=			0	0	0
+wn=33,73	10
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=81,4	49,6	31,8	0	0	0	0	
+na=33,73	33,73	0	0	0	0	0	49,6	Kp	Koszty poœrednie	68% (R+S)
+na=10	10	0	0	0	0	0	83,33	Z	Zysk	12% (R+S+Kp(R+S))
+wc=125,13	93,33	31,8	0	0	0	0	
+pr=2
+kbj=40,7	24,8	15,9	0	0	0	0	
+naj=16,864	16,864	0	0	0	0	0	24,8	Kp	Koszty poœrednie	68% (R+S)
+naj=5	5	0	0	0	0	0	41,664	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=62,564	46,664	15,9	0	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=2
+jm=szt.	020
+pm=3
+wo=0	2	2				0
+
+[PRZEDMIAR]
+wo=2	1	2						
+
+[RMS 1]
+id=5091
+nz=0,4	0	0,4	
+np=0	0	0
+wa=49,6
+wb=93,33
+il=0,8
+uw=
+kj=24,8
+ij=0,4	0,4
+
+[RMS 33]
+id=5092
+nz=1	0	1	
+np=0	0	0
+wa=31,8
+wb=31,8
+il=2
+uw=
+kj=15,9
+ij=1	1
+
+[POZYCJA]
+id=5093
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=Pomiar rezystancji uziemienia ZCh (wymagane R <= 10 Ohm)
+uw=KNNR 5 1305 (do weryf.); nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: 1
+op=0	1	0	0	0	0	0	0	0
+nu=6
+ob=1	1		1
+jm=pomiar	108
+kj=62	0	5
+cj=126,07		116,659	0	9,408
+cjw=		0	
+kjw=			0	0	0
+wn=45,56	13,51
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=67	62	0	5	0	0	0	
+na=45,56	42,16	0	3,4	0	0	0	67	Kp	Koszty poœrednie	68% (R+S)
+na=13,51	12,5	0	1,01	0	0	0	112,56	Z	Zysk	12% (R+S+Kp(R+S))
+wc=126,07	116,66	0	9,41	0	0	0	
+pr=2
+kbj=67	62	0	5	0	0	0	
+naj=45,56	42,16	0	3,4	0	0	0	67	Kp	Koszty poœrednie	68% (R+S)
+naj=13,507	12,499	0	1,008	0	0	0	112,56	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=126,067	116,659	0	9,408	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=1
+jm=pomiar	108
+pm=3
+wo=0	1	1				0
+
+[PRZEDMIAR]
+wo=1	1	1						
+
+[RMS 1]
+id=5094
+nz=1	0	1	
+np=0	0	0
+wa=62
+wb=116,66
+il=1
+uw=
+kj=62
+ij=1	1
+
+[RMS 34]
+id=5095
+nz=1	0	1	
+np=0	0	0
+wa=5
+wb=9,41
+il=1
+uw=
+kj=5
+ij=1	1
+
+[ELEMENT 1]
+na=5. £adowarka DC i zagospodarowanie stanowisk
+wa=7891,08
+kn=1742,2	2787,8	970
+wn=1844,3	546,78
+id=5118
+nu=5
+
+[PODSUMOWANIE]
+wa=
+kb=5500	1742,2	2787,8	970	0	0	0	
+na=1844,3	1184,7	0	659,6	0	0	0	2712,2	Kp	Koszty poœrednie	68% (R+S)
+na=546,78	351,23	0	195,55	0	0	0	4556,5	Z	Zysk	12% (R+S+Kp(R+S))
+wc=7891,08	3278,12	2787,8	1825,15	0	0	0	
+
+[POZYCJA]
+id=5097
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=£adowarka Delta UFC200 (do 187,5 kW) wraz z fundamentem kompozytowym - DOSTAWA INWESTORA
+uw=kalk. w³asna; nak³ady szacunkowe - zweryfikowaæ z katalogiem; Wpisaæ cenê, jeœli w zakresie wykonawcy; obmiar: 1
+op=0	1	0	0	0	0	0	0	0
+nu=1
+ob=1	1		1
+jm=kpl.	000
+kj=0	0	0
+cj=0		0	0	0
+cjw=		0	
+kjw=			0	0	0
+wn=0	0
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=0	0	0	0	0	0	0	
+na=0	0	0	0	0	0	0	0	Kp	Koszty poœrednie	68% (R+S)
+na=0	0	0	0	0	0	0	0	Z	Zysk	12% (R+S+Kp(R+S))
+wc=0	0	0	0	0	0	0	
+pr=2
+kbj=0	0	0	0	0	0	0	
+naj=0	0	0	0	0	0	0	0	Kp	Koszty poœrednie	68% (R+S)
+naj=0	0	0	0	0	0	0	0	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=0	0	0	0	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=1
+jm=kpl.	000
+pm=3
+wo=0	1	1				0
+
+[PRZEDMIAR]
+wo=1	1	1						
+
+[POZYCJA]
+id=5098
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=Posadowienie fundamentu kompozytowego ³adowarki z wypoziomowaniem, podsypka zagêszczona
+uw=kalk. w³asna; nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: 1
+op=0	1	0	0	0	0	0	0	0
+nu=2
+ob=1	1		1
+jm=kpl.	000
+kj=496	190,8	120
+cj=1349,87		933,274	190,8	225,792
+cjw=		0	
+kjw=			0	0	0
+wn=418,88	124,19
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=806,8	496	190,8	120	0	0	0	
+na=418,88	337,28	0	81,6	0	0	0	616	Kp	Koszty poœrednie	68% (R+S)
+na=124,19	99,99	0	24,19	0	0	0	1034,88	Z	Zysk	12% (R+S+Kp(R+S))
+wc=1349,87	933,27	190,8	225,79	0	0	0	
+pr=2
+kbj=806,8	496	190,8	120	0	0	0	
+naj=418,88	337,28	0	81,6	0	0	0	616	Kp	Koszty poœrednie	68% (R+S)
+naj=124,186	99,994	0	24,192	0	0	0	1034,88	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=1349,866	933,274	190,8	225,792	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=1
+jm=kpl.	000
+pm=3
+wo=0	1	1				0
+
+[PRZEDMIAR]
+wo=1	1	1						
+
+[RMS 1]
+id=5099
+nz=8	0	8	
+np=0	0	0
+wa=496
+wb=933,27
+il=8
+uw=
+kj=496
+ij=8	8
+
+[RMS 35]
+id=5100
+nz=1	0	1	
+np=0	0	0
+wa=190,8
+wb=190,8
+il=1
+uw=
+kj=190,8
+ij=1	1
+
+[RMS 36]
+id=5101
+nz=1	0	1	
+np=0	0	0
+wa=120
+wb=225,79
+il=1
+uw=
+kj=120
+ij=1	1
+
+[POZYCJA]
+id=5102
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=Roz³adunek i monta¿ ³adowarki (550 kg) na fundamencie dŸwigiem HDS, wprowadzenie kabli
+uw=kalk. w³asna; nak³ady szacunkowe - zweryfikowaæ z katalogiem; S: HDS z operatorem; obmiar: 1
+op=0	1	0	0	0	0	0	0	0
+nu=3
+ob=1	1		1
+jm=kpl.	000
+kj=372	53	850
+cj=2352,32		699,955	53	1599,36
+cjw=		0	
+kjw=			0	0	0
+wn=830,96	246,36
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=1275	372	53	850	0	0	0	
+na=830,96	252,96	0	578	0	0	0	1222	Kp	Koszty poœrednie	68% (R+S)
+na=246,36	75	0	171,36	0	0	0	2052,96	Z	Zysk	12% (R+S+Kp(R+S))
+wc=2352,32	699,96	53	1599,36	0	0	0	
+pr=2
+kbj=1275	372	53	850	0	0	0	
+naj=830,96	252,96	0	578	0	0	0	1222	Kp	Koszty poœrednie	68% (R+S)
+naj=246,355	74,995	0	171,36	0	0	0	2052,96	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=2352,315	699,955	53	1599,36	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=1
+jm=kpl.	000
+pm=3
+wo=0	1	1				0
+
+[PRZEDMIAR]
+wo=1	1	1						
+
+[RMS 1]
+id=5103
+nz=6	0	6	
+np=0	0	0
+wa=372
+wb=699,96
+il=6
+uw=
+kj=372
+ij=6	6
+
+[RMS 37]
+id=5104
+nz=1	0	1	
+np=0	0	0
+wa=53
+wb=53
+il=1
+uw=
+kj=53
+ij=1	1
+
+[RMS 38]
+id=5105
+nz=1	0	1	
+np=0	0	0
+wa=850
+wb=1599,36
+il=1
+uw=
+kj=850
+ij=1	1
+
+[POZYCJA]
+id=5106
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=Pod³¹czenie zasilania i komunikacji ³adowarki, udzia³ w uruchomieniu z serwisem producenta
+uw=kalk. w³asna; nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: 1
+op=0	1	0	0	0	0	0	0	0
+nu=4
+ob=1	1		1
+jm=kpl.	000
+kj=248	31,8	0
+cj=498,44		466,637	31,8	0
+cjw=		0	
+kjw=			0	0	0
+wn=168,64	50
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=279,8	248	31,8	0	0	0	0	
+na=168,64	168,64	0	0	0	0	0	248	Kp	Koszty poœrednie	68% (R+S)
+na=50	50	0	0	0	0	0	416,64	Z	Zysk	12% (R+S+Kp(R+S))
+wc=498,44	466,64	31,8	0	0	0	0	
+pr=2
+kbj=279,8	248	31,8	0	0	0	0	
+naj=168,64	168,64	0	0	0	0	0	248	Kp	Koszty poœrednie	68% (R+S)
+naj=49,997	49,997	0	0	0	0	0	416,64	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=498,437	466,637	31,8	0	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=1
+jm=kpl.	000
+pm=3
+wo=0	1	1				0
+
+[PRZEDMIAR]
+wo=1	1	1						
+
+[RMS 1]
+id=5107
+nz=4	0	4	
+np=0	0	0
+wa=248
+wb=466,64
+il=4
+uw=
+kj=248
+ij=4	4
+
+[RMS 39]
+id=5108
+nz=1	0	1	
+np=0	0	0
+wa=31,8
+wb=31,8
+il=1
+uw=
+kj=31,8
+ij=1	1
+
+[POZYCJA]
+id=5109
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=S³upek drogowy ochronny bia³o-czarny fi 120, h=1200 mm, kotwiony do pod³o¿a
+uw=kalk. w³asna; nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: 2
+op=0	1	0	0	0	0	0	0	0
+nu=5
+ob=2	2		1
+jm=szt.	020
+kj=49,6	339,2	0
+cj=432,53		93,327	339,2	0
+cjw=		0	
+kjw=			0	0	0
+wn=67,46	20
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=777,6	99,2	678,4	0	0	0	0	
+na=67,46	67,46	0	0	0	0	0	99,2	Kp	Koszty poœrednie	68% (R+S)
+na=20	20	0	0	0	0	0	166,66	Z	Zysk	12% (R+S+Kp(R+S))
+wc=865,05	186,65	678,4	0	0	0	0	
+pr=2
+kbj=388,8	49,6	339,2	0	0	0	0	
+naj=33,728	33,728	0	0	0	0	0	49,6	Kp	Koszty poœrednie	68% (R+S)
+naj=9,999	9,999	0	0	0	0	0	83,328	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=432,527	93,327	339,2	0	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=2
+jm=szt.	020
+pm=3
+wo=0	2	2				0
+
+[PRZEDMIAR]
+wo=2	1	2						
+
+[RMS 1]
+id=5110
+nz=0,8	0	0,8	
+np=0	0	0
+wa=99,2
+wb=186,65
+il=1,6
+uw=
+kj=49,6
+ij=0,8	0,8
+
+[RMS 40]
+id=5111
+nz=1	0	1	
+np=0	0	0
+wa=678,4
+wb=678,4
+il=2
+uw=
+kj=339,2
+ij=1	1
+
+[POZYCJA]
+id=5112
+pd=	KNR	2-31 0702-01	2-31	0702-01		1
+pd5=	KATSRC_UNDEF	KNR 2-31 0702-01	
+na=Znak informacyjny D-18a z tabliczk¹ EV na s³upku fi 60 ocynk. 4,20 m, z fundamentem
+uw=podstawa: KNR 2-31 0702-01 + 0703-04 (analogia); nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: 1
+op=0	1	0	0	0	0	0	0	0
+nu=6
+ob=1	1		1
+jm=kpl.	000
+kj=155	826,8	0
+cj=1118,45		291,648	826,8	0
+cjw=		0	
+kjw=			0	0	0
+wn=105,4	31,25
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=981,8	155	826,8	0	0	0	0	
+na=105,4	105,4	0	0	0	0	0	155	Kp	Koszty poœrednie	68% (R+S)
+na=31,25	31,25	0	0	0	0	0	260,4	Z	Zysk	12% (R+S+Kp(R+S))
+wc=1118,45	291,65	826,8	0	0	0	0	
+pr=2
+kbj=981,8	155	826,8	0	0	0	0	
+naj=105,4	105,4	0	0	0	0	0	155	Kp	Koszty poœrednie	68% (R+S)
+naj=31,248	31,248	0	0	0	0	0	260,4	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=1118,448	291,648	826,8	0	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=1
+jm=kpl.	000
+pm=3
+wo=0	1	1				0
+
+[PRZEDMIAR]
+wo=1	1	1						
+
+[RMS 1]
+id=5113
+nz=2,5	0	2,5	
+np=0	0	0
+wa=155
+wb=291,65
+il=2,5
+uw=
+kj=155
+ij=2,5	2,5
+
+[RMS 41]
+id=5114
+nz=1	0	1	
+np=0	0	0
+wa=826,8
+wb=826,8
+il=1
+uw=
+kj=826,8
+ij=1	1
+
+[POZYCJA]
+id=5115
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=Oznakowanie poziome miejsc postojowych EV (2 miejsca + pas techniczny) farb¹ dwusk³adnikow¹
+uw=kalk. w³asna; nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: 1
+op=0	1	0	0	0	0	0	0	0
+nu=7
+ob=1	1		1
+jm=kpl.	000
+kj=372	1007	0
+cj=1706,96		699,955	1007	0
+cjw=		0	
+kjw=			0	0	0
+wn=252,96	75
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=1379	372	1007	0	0	0	0	
+na=252,96	252,96	0	0	0	0	0	372	Kp	Koszty poœrednie	68% (R+S)
+na=75	75	0	0	0	0	0	624,96	Z	Zysk	12% (R+S+Kp(R+S))
+wc=1706,96	699,96	1007	0	0	0	0	
+pr=2
+kbj=1379	372	1007	0	0	0	0	
+naj=252,96	252,96	0	0	0	0	0	372	Kp	Koszty poœrednie	68% (R+S)
+naj=74,995	74,995	0	0	0	0	0	624,96	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=1706,955	699,955	1007	0	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=1
+jm=kpl.	000
+pm=3
+wo=0	1	1				0
+
+[PRZEDMIAR]
+wo=1	1	1						
+
+[RMS 1]
+id=5116
+nz=6	0	6	
+np=0	0	0
+wa=372
+wb=699,96
+il=6
+uw=
+kj=372
+ij=6	6
+
+[RMS 42]
+id=5117
+nz=1	0	1	
+np=0	0	0
+wa=1007
+wb=1007
+il=1
+uw=
+kj=1007
+ij=1	1
+
+[ELEMENT 1]
+na=6. Pomiary i dokumentacja
+wa=1204,22
+kn=620	0	20
+wn=435,2	129,02
+id=5124
+nu=6
+
+[PODSUMOWANIE]
+wa=
+kb=640	620	0	20	0	0	0	
+na=435,2	421,6	0	13,6	0	0	0	640	Kp	Koszty poœrednie	68% (R+S)
+na=129,02	124,99	0	4,03	0	0	0	1075,2	Z	Zysk	12% (R+S+Kp(R+S))
+wc=1204,22	1166,59	0	37,63	0	0	0	
+
+[POZYCJA]
+id=5119
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=Pomiary odbiorcze: impedancja pêtli zwarcia, ci¹g³oœæ PE, SPD, RCD - z protoko³em
+uw=KNNR 5 1304 (do weryf.); nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: 1
+op=0	1	0	0	0	0	0	0	0
+nu=1
+ob=1	1		1
+jm=kpl.	000
+kj=248	0	20
+cj=504,27		466,637	0	37,632
+cjw=		0	
+kjw=			0	0	0
+wn=182,24	54,03
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=268	248	0	20	0	0	0	
+na=182,24	168,64	0	13,6	0	0	0	268	Kp	Koszty poœrednie	68% (R+S)
+na=54,03	50	0	4,03	0	0	0	450,24	Z	Zysk	12% (R+S+Kp(R+S))
+wc=504,27	466,64	0	37,63	0	0	0	
+pr=2
+kbj=268	248	0	20	0	0	0	
+naj=182,24	168,64	0	13,6	0	0	0	268	Kp	Koszty poœrednie	68% (R+S)
+naj=54,029	49,997	0	4,032	0	0	0	450,24	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=504,269	466,637	0	37,632	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=1
+jm=kpl.	000
+pm=3
+wo=0	1	1				0
+
+[PRZEDMIAR]
+wo=1	1	1						
+
+[RMS 1]
+id=5120
+nz=4	0	4	
+np=0	0	0
+wa=248
+wb=466,64
+il=4
+uw=
+kj=248
+ij=4	4
+
+[RMS 43]
+id=5121
+nz=1	0	1	
+np=0	0	0
+wa=20
+wb=37,63
+il=1
+uw=
+kj=20
+ij=1	1
+
+[POZYCJA]
+id=5122
+pd=						0
+pd5=	KATSRC_UNDEF		
+na=Dokumentacja powykonawcza, protoko³y, oœwiadczenie kierownika robót
+uw=kalk. w³asna; nak³ady szacunkowe - zweryfikowaæ z katalogiem; obmiar: 1
+op=0	1	0	0	0	0	0	0	0
+nu=2
+ob=1	1		1
+jm=kpl.	000
+kj=372	0	0
+cj=699,96		699,955	0	0
+cjw=		0	
+kjw=			0	0	0
+wn=252,96	75
+prn=3
+wcn=1	1	1	1	1	1	1	1
+
+[PODSUMOWANIE]
+wa=
+kb=372	372	0	0	0	0	0	
+na=252,96	252,96	0	0	0	0	0	372	Kp	Koszty poœrednie	68% (R+S)
+na=75	75	0	0	0	0	0	624,96	Z	Zysk	12% (R+S+Kp(R+S))
+wc=699,96	699,96	0	0	0	0	0	
+pr=2
+kbj=372	372	0	0	0	0	0	
+naj=252,96	252,96	0	0	0	0	0	372	Kp	Koszty poœrednie	68% (R+S)
+naj=74,995	74,995	0	0	0	0	0	624,96	Z	Zysk	12% (R+S+Kp(R+S))
+wcj=699,955	699,955	0	0	0	0	0	
+
+[OBMIAR NEX]
+id=0
+ob=1
+jm=kpl.	000
+pm=3
+wo=0	1	1				0
+
+[PRZEDMIAR]
+wo=1	1	1						
+
+[RMS 1]
+id=5123
+nz=6	0	6	
+np=0	0	0
+wa=372
+wb=699,96
+il=6
+uw=
+kj=372
+ij=6	6
+
